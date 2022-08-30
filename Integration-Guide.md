@@ -20,7 +20,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     // UI 구성을 위해 필요
     implementation 'com.google.android.material:material:1.4.0'
 
-    implementation 'com.adbc.sdk.adboost.v2:adboost_ow:1.0@aar'
+    implementation 'com.adbc.sdk.adboost.v2:adboost_ow:1.1@aar'
 }</code></pre>
 
 <br><br>
@@ -32,11 +32,7 @@ SDK를 사용할 수 없습니다.
 <pre><code>&lt;uses-permission android:name="android.permission.INTERNET"/&gt;
 &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/&gt;
 &lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;
-&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;
-&lt;uses-permission android:name="android.permission.GET_ACCOUNTS"/&gt;</code></pre>
-
-※ GET_ACCOUNTS 권한의 경우 런타임 시 사용자 동의가 필요한 권한입니다.
-
+&lt;uses-permission android:name="com.google.android.gms.permission.AD_ID"/&gt;</code></pre>
 
 <br><br>
 
